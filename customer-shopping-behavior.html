@@ -1,0 +1,153 @@
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Customer Shopping Behavior Pipeline | Dalia Magdy</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<a href="index.html" class="logo"><strong>Dalia Magdy</strong> <span>Analytics &amp; Ops</span></a>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="customer-shopping-behavior.html">Customer Behavior Case Study</a></li>
+							<li><a href="hr-attrition-dashboard.html">HR Attrition Case Study</a></li>
+							<li><a href="index.html#contact">Contact</a></li>
+						</ul>
+						<ul class="actions stacked">
+							<li><a href="https://github.com/DaliaLabib" target="_blank" rel="noopener noreferrer" class="button primary fit">GitHub</a></li>
+							<li><a href="https://www.linkedin.com/in/dalia-magdy-09a81686/" target="_blank" rel="noopener noreferrer" class="button fit">LinkedIn</a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main" class="alt">
+
+						<!-- One -->
+							<section id="one">
+								<div class="inner">
+									<header class="major">
+										<h1>Customer Shopping Behavior Analysis</h1>
+										<p>End-to-End Analytics Pipeline: Python (Pandas) &bull; SQL Server &bull; Power BI</p>
+									</header>
+									<span class="image main"><img src="images/pic01.jpg" alt="Customer Shopping Behavior Power BI Dashboard" /></span>
+
+									<h2>Business Objective</h2>
+									<p>Retail and commercial operations teams needed clear visibility into how customer demographics, loyalty status, and promotional discounting drive revenue and repeat purchasing. This project transforms raw transactional customer records into an automated, queryable data pipeline feeding an executive Power BI report.</p>
+
+									<hr class="major" />
+
+									<h2>End-to-End Architecture &amp; Technical Execution</h2>
+									<div class="row">
+										<div class="col-4 col-12-medium">
+											<h3>1. Data Engineering (Python)</h3>
+											<ul>
+												<li>Cleaned and standardized raw retail transaction records using <strong>Pandas</strong>.</li>
+												<li>Imputed missing review ratings using category-level median values to preserve distribution integrity.</li>
+												<li>Engineered behavioral features including age brackets and purchase frequency metrics, removing redundant columns before loading directly into <strong>SQL Server</strong> via SQLAlchemy.</li>
+											</ul>
+										</div>
+										<div class="col-4 col-12-medium">
+											<h3>2. Business Querying (SQL Server)</h3>
+											<ul>
+												<li>Segmented customers into <em>New</em>, <em>Returning</em>, and <em>Loyal</em> tiers using Common Table Expressions (CTEs) and window functions.</li>
+												<li>Evaluated revenue contribution across gender, age groups, subscription status, and shipping tiers.</li>
+												<li>Identified high-value discount-reliant shoppers and top-performing products per category.</li>
+											</ul>
+										</div>
+										<div class="col-4 col-12-medium">
+											<h3>3. Executive Reporting (Power BI)</h3>
+											<ul>
+												<li>Built interactive KPI cards tracking total customer base, average purchase value, and average review rating.</li>
+												<li>Designed visual breakdowns for revenue and sales volume by product category and age demographic.</li>
+												<li>Added dynamic slicers for subscription status, gender, category, and shipping type to enable self-service exploration.</li>
+											</ul>
+										</div>
+									</div>
+
+									<hr class="major" />
+
+									<h2>Key Analytical Focus Areas</h2>
+									<div class="table-wrapper">
+										<table>
+											<thead>
+												<tr>
+													<th>Business Question</th>
+													<th>Analytical Method</th>
+													<th>Operational Value</th>
+												</tr>
+											</thead>
+											<tbody>
+												<tr>
+													<td>Customer Lifecycle Segmentation</td>
+													<td>SQL CTEs categorizing purchase history into New, Returning, and Loyal cohorts</td>
+													<td>Guides targeted retention vs. acquisition spend</td>
+												</tr>
+												<tr>
+													<td>Promotional Discount Effectiveness</td>
+													<td>SQL aggregation comparing spend and discount rate by item and buyer profile</td>
+													<td>Prevents margin erosion from unnecessary discounting</td>
+												</tr>
+												<tr>
+													<td>Subscription &amp; Shipping Behavior</td>
+													<td>Cross-tabulation of average spend across Express vs. Standard shipping and subscribers</td>
+													<td>Aligns fulfillment SLAs with high-LTV customer segments</td>
+												</tr>
+											</tbody>
+										</table>
+									</div>
+
+									<ul class="actions">
+										<li><a href="https://github.com/DaliaLabib" target="_blank" rel="noopener noreferrer" class="button primary">View Code &amp; SQL Scripts on GitHub</a></li>
+										<li><a href="index.html#one" class="button">Back to All Projects</a></li>
+									</ul>
+								</div>
+							</section>
+
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<div class="inner">
+							<ul class="icons">
+								<li><a href="https://github.com/DaliaLabib" target="_blank" rel="noopener noreferrer" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+								<li><a href="https://www.linkedin.com/in/dalia-magdy-09a81686/" target="_blank" rel="noopener noreferrer" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; Dalia Magdy</li><li>Design: <a href="https://html5up.net" target="_blank" rel="noopener noreferrer">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
